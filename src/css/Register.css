@@ -1,0 +1,100 @@
+/* Full Page Center */
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f5f7fa;
+}
+
+.register-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 900px;
+}
+
+.register-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input Group */
+/* ✅ GRID LAYOUT */
+.register-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    /* Desktop = 2 fields per row */
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.register-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.register-group label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.register-group input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Full width fields */
+.full-width {
+    grid-column: span 2;
+}
+
+.register-group input:focus {
+    border-color: #585996;
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+/* Section Divider */
+.section-title {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 5px;
+}
+
+/* Button */
+/* Register button */
+.register-btn {
+    width: 100%;
+    padding: 12px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ✅ MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .register-grid {
+        grid-template-columns: 1fr;
+        /* Mobile = 1 field per row */
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+}
+
+.register-btn:hover {
+    background: #4f46e5;
+    transform: translateY(-1px);
+}

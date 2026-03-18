@@ -1,0 +1,91 @@
+.invoice-container {
+    width: 800px;
+    background: #f3f3f3;
+    padding: 30px;
+    margin: 20px auto;
+    border: 1px solid #aaa;
+}
+
+/* HEADER */
+.invoice-header {
+    text-align: center;
+}
+
+.invoice-header h1 {
+    color: red;
+    font-size: 32px;
+    margin: 0;
+    font-weight: bold;
+}
+
+.tagline {
+    font-size: 12px;
+    border: 1px solid #000;
+    display: inline-block;
+    padding: 4px 8px;
+    margin-top: 5px;
+}
+
+/* SHOP DETAILS */
+.shop-details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.bill-info h3 {
+    color: red;
+    margin: 0;
+    font-size: 20px;
+}
+
+/* TABLE */
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.invoice-table th {
+    background: #5f7f2e;
+    color: white;
+    padding: 8px;
+    border: 1px solid #444;
+}
+
+.invoice-table td {
+    border: 1px solid #999;
+    padding: 6px;
+    text-align: center;
+}
+
+/* TOTALS */
+.totals {
+    width: 250px;
+    margin-left: auto;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.totals p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.totals h3 {
+    display: flex;
+    justify-content: space-between;
+    border-top: 2px solid #000;
+    padding-top: 5px;
+}
+
+/* TERMS */
+.terms {
+    margin-top: 40px;
+    border: 1px solid #444;
+    padding: 10px;
+    font-size: 12px;
+    width: 300px;
+}

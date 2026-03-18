@@ -1,0 +1,12 @@
+.chart-parent-component {
+    margin: 6rem auto;
+}
+
+.sales-chart-component {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.chart-component {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}

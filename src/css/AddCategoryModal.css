@@ -1,0 +1,100 @@
+/* Background Overlay */
+.categoryModalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Modal Box */
+.categoryModalContainer {
+  width: 380px;
+  background-color: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+  animation: categoryModalFadeIn 0.25s ease;
+}
+
+/* Title */
+.categoryModalTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 18px;
+}
+
+/* Input Field */
+.categoryModalInput {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.categoryModalInput:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* Button Wrapper */
+.categoryModalButtonWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 22px;
+  gap: 12px;
+}
+
+/* Cancel Button */
+.categoryModalCancelBtn {
+  padding: 9px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.categoryModalCancelBtn:hover {
+  background-color: #e8b4b4;
+}
+
+/* Save Button */
+.categoryModalSaveBtn {
+  padding: 9px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.categoryModalSaveBtn:hover {
+  background-color: #1e40af;
+}
+
+/* Animation */
+@keyframes categoryModalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

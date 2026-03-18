@@ -1,0 +1,88 @@
+.expense-form-page {
+  background: #f6f8fb;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.expense-form-card {
+  width: 100%;
+  max-width: 850px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 10px 20px;
+}
+
+.expense-form-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.expense-form-header p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* GRID */
+.expense-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0px 20px;
+}
+
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+textarea {
+  resize: none;
+  min-height: 90px;
+}
+
+/* BUTTONS */
+.expense-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background: #0074e0;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #005ec2;
+}
+
+.btn-secondary {
+  background: #f3f5f9;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: #555;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #e8ebf1;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .expense-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

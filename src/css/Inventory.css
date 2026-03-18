@@ -1,0 +1,97 @@
+.inventory-header {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.inventory-header h3 {
+  margin: 0;
+}
+
+.inventory-header p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.inventory-table th {
+  text-align: center;
+  background: #f2f4f7;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.inventory-table td {
+  padding: 7px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  text-align: center;
+}
+
+.action-btn-inventroy-edit {
+  border: none;
+  padding: 6px 6px;
+  margin-right: 6px;
+  border-radius: 5px;
+  color: #534eb9;
+  cursor: pointer;
+}
+
+.action-btn-inventroy-delete {
+  border: none;
+  padding: 6px 6px;
+  margin-right: 6px;
+  border-radius: 5px;
+  color: #d90429;
+  cursor: pointer;
+}
+
+.stock-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+/* Low Stock */
+.stock-badge.low {
+  background-color: #ffe5e5;
+  color: #d90429;
+}
+
+/* Medium Stock */
+.stock-badge.medium {
+  background-color: #fff4cc;
+  color: #b08900;
+}
+
+/* High Stock */
+.stock-badge.high {
+  background-color: #e6f7ee;
+  color: #1b7f5a;
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+}

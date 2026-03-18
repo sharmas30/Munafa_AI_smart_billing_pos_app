@@ -1,0 +1,132 @@
+.expense-page {
+  padding: 2px;
+  background: #f6f8fb;
+}
+
+/* Header */
+.expense-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.expense-header h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.expense-count {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Actions */
+.expense-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.expense-actions input {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  width: 220px;
+  transition: 0.3s;
+}
+
+.expense-actions input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* Buttons */
+.more-btn,
+.add-btn {
+  border: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.more-btn {
+  background: white;
+  border: 1px solid #e5e7eb;
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  font-weight: 500;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(99, 102, 241, 0.3);
+}
+
+/* Table */
+.expense-table-wrapper {
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.expense-table thead {
+  background: #f9fafb;
+}
+
+.expense-table th {
+  text-align: left;
+  padding: 14px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.expense-table td {
+  padding: 14px;
+  border-top: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.expense-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Amount */
+.amount {
+  font-weight: 600;
+  color: #ef4444;
+}
+
+/* Action Buttons */
+/* .action {
+  border: none;
+  padding: 7px 10px;
+  border-radius: 7px;
+  margin-right: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+} */
+
+/* .action.edit {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.action.delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.action:hover {
+  transform: scale(1.05);
+} */

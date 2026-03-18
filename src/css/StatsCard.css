@@ -1,0 +1,69 @@
+.status-card-component {
+    justify-content: space-evenly;
+}
+
+.kpi-card {
+    position: relative;
+    border-radius: 18px;
+    padding: 22px;
+    color: #fff;
+    min-height: 140px;
+    width: 18rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* Text */
+.kpi-content h4 {
+    font-size: 14px;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 8px;
+}
+
+.kpi-content h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.kpi-content p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* Icon box */
+.kpi-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.monthly-growth-profit {
+    color: black;
+}
+
+/* Gradients */
+.blue-bg {
+    background: linear-gradient(135deg, #0f5fff, #2a7cff);
+}
+
+.green-bg {
+    background: linear-gradient(135deg, #0f8a3c, #2bb673);
+}
+
+.purple-bg {
+    background: linear-gradient(135deg, #8e2de2, #c471ed);
+}
+
+.red-bg {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+}
